@@ -1,0 +1,5 @@
+{
+  "name": "Prim-Nation Brands",
+  "description": "Premium multi-service business combining Videography, Photography, Barbershop, and Fragrances.",
+  "requestFramePermissions": ["geolocation"]
+}
